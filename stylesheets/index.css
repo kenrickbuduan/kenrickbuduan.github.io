@@ -1,0 +1,124 @@
+/* Set universal values below */
+* {
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+/* Body-specific values */
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #f0f0f0;
+    color: #000;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    padding: 48px;
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.profile-picture {
+    display: block;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.description {
+    margin: 8px 0 24px;
+    color: #767676;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Set the properties of links below */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.links a {
+    display: block;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    color: #000;
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.5s ease, color 0.5s ease;
+}
+
+.links a:hover {
+    background: #000;
+    color: #fff;
+}
+
+.links a:focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+footer {
+    margin-top: 24px;
+    padding-top: 12px;
+    border-top: 1px solid #ccc;
+    color: #767676;
+    font-size: 0.84rem;
+    text-align: center;
+}
+
+/* Media query for dark mode */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #101010;
+        color: #fff;
+    }
+
+    .card {
+        border-color: #505050;
+        background: #303030;
+    }
+
+    .description {
+        color: #b3b3b3;
+    }
+
+    .links a {
+        border-color: #505050;
+        color: #fff;
+    }
+
+    .links a:hover {
+        background: #fff;
+        color: #000;
+    }
+
+    .links a:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+    }
+
+    footer {
+        border-top: 1px solid #505050;
+        color: #b3b3b3;
+    }
+}
