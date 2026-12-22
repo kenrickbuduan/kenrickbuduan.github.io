@@ -4,17 +4,19 @@
     font-family: system-ui, sans-serif;
 }
 
-/* Body-specific values */
+/* Set body to flexbox for centering the page */
 body {
     display: flex;
     align-items: center;
     justify-content: center;
     min-height: 100vh;
     margin: 0;
+    padding: 0 12px;
     background: #f0f0f0;
     color: #000;
 }
 
+/* Card containing the main content */
 .card {
     width: 100%;
     max-width: 480px;
@@ -24,6 +26,7 @@ body {
     border-radius: 10px;
 }
 
+/* Profile picture properties */
 .profile-picture {
     display: block;
     width: 150px;
@@ -34,6 +37,7 @@ body {
     object-position: top center;
 }
 
+/* Title and description */
 h1 {
     margin: 0;
     font-size: 2rem;
@@ -48,7 +52,7 @@ h1 {
     text-align: center;
 }
 
-/* Set the properties of links below */
+/* Links */
 .links {
     display: flex;
     flex-direction: column;
@@ -77,6 +81,7 @@ h1 {
     outline-offset: 2px;
 }
 
+/* Footer */
 footer {
     margin-top: 24px;
     padding-top: 12px;
